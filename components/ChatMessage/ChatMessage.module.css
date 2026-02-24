@@ -1,0 +1,65 @@
+.container {
+  display: flex;
+  margin-bottom: 2px;
+}
+
+.container.end {
+  justify-content: flex-end;
+}
+.container.center {
+  justify-content: center;
+}
+
+.wrapper {
+  max-width: 78%;
+  padding: 0.55rem 0.875rem;
+  border-radius: 14px;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  letter-spacing: -0.1px;
+  word-break: break-word;
+}
+
+.wrapper p {
+  margin: 0;
+}
+.wrapper p:first-child {
+  /* sender name */
+  font-size: 0.7rem;
+  font-weight: 500;
+  color: var(--text-muted, #7c8099);
+  margin-bottom: 0.2rem;
+  letter-spacing: 0.02em;
+}
+
+/* Other user */
+.wrapper {
+  background: var(--bubble-other, #1c202c);
+  color: var(--text, #e8eaf2);
+  border: 1px solid var(--border, #252938);
+  border-radius: 14px 14px 14px 4px;
+}
+
+/* Own message */
+.blueBgColor {
+  background: linear-gradient(135deg, #2f56f0, #1e3ecf);
+  color: #fff;
+  border: none;
+  border-radius: 14px 14px 4px 14px;
+  box-shadow: 0 2px 12px rgba(47, 86, 240, 0.3);
+}
+
+.blueBgColor p:first-child {
+  color: rgba(255, 255, 255, 0.65);
+}
+
+/* System message */
+.grayBgColor {
+  background: var(--system-bg, #1a1d26);
+  border: 1px solid var(--border, #252938);
+  border-radius: 20px;
+  padding: 0.3rem 0.875rem;
+  font-size: 0.72rem;
+  font-family: monospace;
+  color: var(--text-muted, #4a4f66);
+}
